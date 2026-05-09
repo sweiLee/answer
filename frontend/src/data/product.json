@@ -1,0 +1,89 @@
+{
+  "id": "pixel-9-pro",
+  "name": "Pixel 9 Pro",
+  "description": "The Pixel 9 Pro is Google's most advanced phone yet. Featuring a 6.7-inch Super Actua LTPO OLED display with 120 Hz adaptive refresh rate, the Tensor G4 chip powers next-generation AI experiences including Magic Eraser, Best Take, and real-time language translation. The triple rear camera system — 50 MP wide, 48 MP telephoto with 5x optical zoom, and 48 MP ultrawide — delivers stunning photos in any light. With a 5050 mAh battery, 30 W fast charging, and seven years of OS and security updates, it is built to last. Available in four beautiful colours and three storage capacities.",
+  "defaultImage": "https://placehold.co/600x600/1a1a2e/ffffff?text=Pixel+9+Pro",
+  "variantDimensions": ["Color", "Storage"],
+  "variantOptions": {
+    "Color": ["Obsidian", "Porcelain", "Bay", "Mint"],
+    "Storage": ["128 GB", "256 GB", "512 GB"]
+  },
+  "skus": [
+    {
+      "id": "p9p-obsidian-128",
+      "price": 999,
+      "stock": 15,
+      "attributes": { "Color": "Obsidian", "Storage": "128 GB" },
+      "imageUrl": "https://placehold.co/600x600/1a1a1a/ffffff?text=Obsidian"
+    },
+    {
+      "id": "p9p-obsidian-256",
+      "price": 1059,
+      "stock": 8,
+      "attributes": { "Color": "Obsidian", "Storage": "256 GB" }
+    },
+    {
+      "id": "p9p-obsidian-512",
+      "price": 1179,
+      "stock": 0,
+      "attributes": { "Color": "Obsidian", "Storage": "512 GB" }
+    },
+    {
+      "id": "p9p-porcelain-128",
+      "price": 999,
+      "stock": 10,
+      "attributes": { "Color": "Porcelain", "Storage": "128 GB" },
+      "imageUrl": "https://placehold.co/600x600/f5f0e8/333333?text=Porcelain"
+    },
+    {
+      "id": "p9p-porcelain-256",
+      "price": 1059,
+      "stock": 5,
+      "attributes": { "Color": "Porcelain", "Storage": "256 GB" }
+    },
+    {
+      "id": "p9p-porcelain-512",
+      "price": 1179,
+      "stock": 2,
+      "attributes": { "Color": "Porcelain", "Storage": "512 GB" }
+    },
+    {
+      "id": "p9p-bay-128",
+      "price": 999,
+      "stock": 6,
+      "attributes": { "Color": "Bay", "Storage": "128 GB" },
+      "imageUrl": "https://placehold.co/600x600/4a90d9/ffffff?text=Bay"
+    },
+    {
+      "id": "p9p-bay-256",
+      "price": 1059,
+      "stock": 4,
+      "attributes": { "Color": "Bay", "Storage": "256 GB" }
+    },
+    {
+      "id": "p9p-bay-512",
+      "price": 1179,
+      "stock": 1,
+      "attributes": { "Color": "Bay", "Storage": "512 GB" }
+    },
+    {
+      "id": "p9p-mint-128",
+      "price": 999,
+      "stock": 3,
+      "attributes": { "Color": "Mint", "Storage": "128 GB" },
+      "imageUrl": "https://placehold.co/600x600/7dcea0/ffffff?text=Mint"
+    },
+    {
+      "id": "p9p-mint-256",
+      "price": 1059,
+      "stock": 7,
+      "attributes": { "Color": "Mint", "Storage": "256 GB" }
+    },
+    {
+      "id": "p9p-mint-512",
+      "price": 1179,
+      "stock": 0,
+      "attributes": { "Color": "Mint", "Storage": "512 GB" }
+    }
+  ]
+}
